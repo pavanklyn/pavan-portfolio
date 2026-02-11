@@ -17,7 +17,6 @@ function App() {
 
       {/* Hero Section */}
       <section className="hero">
-
         <div>
           <h1>Hi, I'm Pavankalyan 👋</h1>
 
@@ -49,13 +48,43 @@ function App() {
         />
       </section>
 
-      {/* Skills */}
+      {/* Skills Section */}
       <section id="skills" className="section">
         <h2 className="section-title">Skills</h2>
 
+        {/* Technical Skills */}
+        <h3 className="sub-title">Technical Skills</h3>
         <div className="grid">
-          {["Python", "Django", "Flask", "AWS", "REST APIs",
-            "MySQL", "MongoDB", "Docker", "Git", "GenAI"].map((skill) => (
+          {[
+            "Python",
+            "JavaScript",
+            "React.js",
+            "Django",
+            "Flask",
+            "REST APIs",
+            "AWS",
+            "MySQL",
+            "MongoDB",
+            "Docker",
+            "Git"
+          ].map((skill) => (
+            <div key={skill} className="card">{skill}</div>
+          ))}
+        </div>
+
+        {/* Core Competencies */}
+        <h3 className="sub-title" style={{ marginTop: "60px" }}>
+          Core Competencies
+        </h3>
+        <div className="grid">
+          {[
+            "Problem-Solving",
+            "Cross-Functional Collaboration",
+            "Technical Communication",
+            "GenAI Applications",
+            "Prompt Engineering",
+            "Automation & Productivity Workflows"
+          ].map((skill) => (
             <div key={skill} className="card">{skill}</div>
           ))}
         </div>
@@ -66,25 +95,23 @@ function App() {
         <h2 className="section-title">Projects</h2>
 
         <div className="grid">
-
           <div className="card">
             <h3>Mini E-Commerce</h3>
-            <p>Flask-based app with cart & authentication.</p>
+            <p>Flask-based application with product catalog, cart management, and authentication.</p>
             <p><strong>Python • Flask • SQL</strong></p>
           </div>
 
           <div className="card">
-            <h3>Real-Time Banking</h3>
-            <p>Secure banking system with AWS deployment.</p>
+            <h3>Real-Time Banking System</h3>
+            <p>Secure banking platform with fund transfer, authentication, and AWS deployment.</p>
             <p><strong>Python • AWS • REST APIs</strong></p>
           </div>
 
           <div className="card">
             <h3>Data Protection Scheme</h3>
-            <p>Encryption system using KP-ABE & Blockchain.</p>
+            <p>Encryption-based system using KP-ABE and Blockchain for secure data access.</p>
             <p><strong>Java • MySQL • Blockchain</strong></p>
           </div>
-
         </div>
       </section>
 
